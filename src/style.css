@@ -1,0 +1,48 @@
+@import url(https://fonts.google.com/share?selection.family=Kapakana:wght@300..400|Kumbh+Sans:wght@100..900|Manrope:wght@200..800|Noto+Sans+JP:wght@100..900|Outfit:wght@100..900|Roboto:ital,wght@0,100..900;1,100..900);
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+    height: 100vh;
+
+   
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    max-width: 270px;
+    height: 420px;
+    border-radius: 10px;
+    gap: 10px;
+
+    
+    background-color: hsl(0, 0%, 100%);
+
+}
+
+picture img{
+    width: 230px;
+    height: 230px;
+    border-radius: 10px;
+    margin: 10px;   
+    
+}
+
+/* .information {
+    margin: 10px;
+} */
+
+.information span{
+    color: hsl(218, 44%, 22%);
+    font-size: 21px;
+}
+
+p {
+    color: hsl(216, 15%, 48%);
+    margin: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
